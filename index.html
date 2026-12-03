@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Kotchin Production - recording, music production, workshops, video production and custom band merchandise.">
+<meta name="description" content="Kotchin Production - music production, recording, workshops, video production and band merchandise.">
 <title>Kotchin Production | Music, Film & Merch</title>
 <style>
 :root {
@@ -88,6 +88,19 @@ th,td {padding:13px;text-align:left;border:1px solid var(--line);color:var(--mut
 th {color:var(--gold);background:#242019}
 .contact {text-align:center;background:#1b1915}
 .contact p {max-width:650px;margin:0 auto 15px}
+.video-grid {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;
+}
+.video-card {
+  background:var(--panel);border:1px solid var(--line);
+  padding:14px;border-radius:5px;
+}
+.video-frame {
+  position:relative;width:100%;aspect-ratio:16/9;
+}
+.video-frame iframe {
+  position:absolute;inset:0;width:100%;height:100%;border:0;
+}
 footer {
   text-align:center;padding:25px;color:var(--muted);
   border-top:1px solid var(--line);font-size:.85rem;
@@ -101,11 +114,12 @@ footer {
 }
 </style>
 </head>
-
 <body>
+
 <header>
   <a class="logo" href="#home">KOTCHIN PRODUCTION</a>
   <nav aria-label="Main navigation">
+    <a href="kotchin.html">Kotchin</a>
     <a href="#about">About</a>
     <a href="#services">Services</a>
     <a href="#workshops">Workshops</a>
@@ -117,9 +131,10 @@ footer {
 </header>
 
 <main>
+
 <section class="hero" id="home">
   <div class="hero-content">
-    <div class="eyebrow">Music · Film · Creativity</div>
+    <div class="eyebrow">Music · Film · Workshops · Creativity</div>
     <h1>Make music.<br>Tell stories.<br>Create together.</h1>
     <p>
       Supporting artists, bands and communities to bring their
@@ -147,6 +162,7 @@ footer {
       or creating something together as a group, Kotchin is here
       to support your vision.
     </p>
+    <a class="button" href="kotchin.html">Discover Kotchin</a>
   </div>
 </section>
 
@@ -159,50 +175,27 @@ footer {
   <div class="grid">
     <article class="card">
       <h3>Audio Production</h3>
-      <p>
-        Recording and music production for solo artists and bands.
-        Bring your ideas, songs and sounds into the studio and
-        develop them into finished recordings.
-      </p>
+      <p>Recording and music production for solo artists and bands. Bring your ideas, songs and sounds into the studio and develop them into finished recordings.</p>
     </article>
     <article class="card">
       <h3>Mixing & Mastering</h3>
-      <p>
-        Kotchin will take your songs and mix them to a professional
-        standard, bringing out the best in your music and giving
-        your tracks a polished, finished sound.
-      </p>
+      <p>Kotchin will take your songs and mix them to a professional standard, bringing out the best in your music and giving your tracks a polished, finished sound.</p>
     </article>
     <article class="card">
       <h3>Songwriting Workshops</h3>
-      <p>
-        Creative songwriting sessions for individuals and groups.
-        Explore ideas, develop lyrics and melodies, and create
-        original songs together.
-      </p>
+      <p>Creative songwriting sessions for individuals and groups. Explore ideas, develop lyrics and melodies, and create original songs together.</p>
     </article>
     <article class="card">
       <h3>One-to-One Mentoring</h3>
-      <p>
-        One-to-one music technology support and live performance
-        mentoring. Build your skills, develop your confidence and
-        get practical support with your music.
-      </p>
+      <p>One-to-one music technology support and live performance mentoring. Build your skills, develop your confidence and get practical support with your music.</p>
     </article>
     <article class="card">
       <h3>Video Production</h3>
-      <p>
-        Music videos, live performance films and artist showreels.
-        Creative visual production to help bring your ideas to life.
-      </p>
+      <p>Music videos, live performance films and artist showreels. Creative visual production to help bring your ideas to life.</p>
     </article>
     <article class="card">
       <h3>Live Band Recording</h3>
-      <p>
-        Want to record your whole band together in the same room?
-        I'm here to help you capture the energy, feel and authentic
-        sound of your band playing live.
-      </p>
+      <p>Want to record your whole band together in the same room? I'm here to help you capture the energy, feel and authentic sound of your band playing live.</p>
     </article>
   </div>
 </section>
@@ -217,17 +210,17 @@ footer {
     <article class="card package">
       <h3>Single Recording</h3>
       <p>Record a single track, whether you are a solo artist or a band. Get support with recording and developing your song.</p>
-      <a class="email" href="mailto:o.seager@yahoo.co.uk?subject=Single%20Recording%20Enquiry">Enquire about a single</a>
+      <a class="email" href="#contact">Enquire about a single</a>
     </article>
     <article class="card package">
       <h3>EP Recording</h3>
       <p>Record an EP with production support, helping you shape your sound and bring a collection of songs together.</p>
-      <a class="email" href="mailto:o.seager@yahoo.co.uk?subject=EP%20Recording%20Enquiry">Enquire about an EP</a>
+      <a class="email" href="#contact">Enquire about an EP</a>
     </article>
     <article class="card package">
       <h3>Full Album Recording</h3>
       <p>Full album recording for solo artists and live bands, with support throughout the recording process.</p>
-      <a class="email" href="mailto:o.seager@yahoo.co.uk?subject=Album%20Recording%20Enquiry">Enquire about an album</a>
+      <a class="email" href="#contact">Enquire about an album</a>
     </article>
   </div>
 </section>
@@ -246,38 +239,22 @@ footer {
   <div class="grid">
     <article class="card package">
       <h3>Song in a Day</h3>
-      <p>
-        A fun, creative workshop where participants work together
-        to write and create an original song in one day. Everyone
-        can contribute ideas, lyrics and melodies. All participants
-        will receive the finished track by email.
-      </p>
+      <p>A fun, creative workshop where participants work together to write and create an original song in one day. Everyone can contribute ideas, lyrics and melodies. All participants will receive the finished track by email.</p>
     </article>
     <article class="card package">
       <h3>Songwriting Workshop</h3>
-      <p>
-        Explore ideas, write lyrics, develop melodies and create
-        original songs together in a supportive and creative setting.
-      </p>
+      <p>Explore ideas, write lyrics, develop melodies and create original songs together in a supportive and creative setting.</p>
     </article>
     <article class="card package">
       <h3>Music Production Workshop</h3>
-      <p>
-        An introduction to recording and music production, giving
-        participants the opportunity to explore how music is
-        created and recorded.
-      </p>
+      <p>An introduction to recording and music production, giving participants the opportunity to explore how music is created and recorded.</p>
     </article>
     <article class="card package">
       <h3>Bespoke Community Workshops</h3>
-      <p>
-        Tailored music and creative sessions for community groups
-        and organisations, shaped around the needs and interests
-        of each group.
-      </p>
+      <p>Tailored music and creative sessions for community groups and organisations, shaped around the needs and interests of each group.</p>
     </article>
   </div>
-  <p><a class="button" href="mailto:o.seager@yahoo.co.uk?subject=Workshop%20Enquiry">Ask about workshops</a></p>
+  <p><a class="button" href="#contact">Ask about workshops</a></p>
 </section>
 
 <section id="mentoring">
@@ -294,7 +271,7 @@ footer {
       has supported international artists and brings practical
       knowledge and experience to one-to-one mentoring.
     </p>
-    <a class="button" href="mailto:o.seager@yahoo.co.uk?subject=One-to-One%20Mentoring%20Enquiry">Enquire about mentoring</a>
+    <a class="button" href="#contact">Enquire about mentoring</a>
   </div>
 </section>
 
@@ -327,22 +304,54 @@ footer {
       ideas to life.
     </p>
   </div>
+
   <div class="grid">
     <article class="card package">
       <h3>Live Music Video</h3>
       <p>Professional 4K footage for solo artists, bands and live performances. Capture the energy of your music on film.</p>
-      <a class="email" href="mailto:o.seager@yahoo.co.uk?subject=Live%20Music%20Video%20Enquiry">Enquire about a live music video</a>
+      <a class="email" href="#contact">Enquire about a live music video</a>
     </article>
     <article class="card package">
       <h3>Full Music Video</h3>
       <p>Creative planning, filming and editing to bring your song and visual ideas together in a complete music video.</p>
-      <a class="email" href="mailto:o.seager@yahoo.co.uk?subject=Music%20Video%20Enquiry">Enquire about a music video</a>
+      <a class="email" href="#contact">Enquire about a music video</a>
     </article>
     <article class="card package">
       <h3>Artist & Band Showreel</h3>
       <p>Professional showreels for solo artists, bands and actors. Showcase your talent, personality and work.</p>
-      <a class="email" href="mailto:o.seager@yahoo.co.uk?subject=Showreel%20Enquiry">Enquire about a showreel</a>
+      <a class="email" href="#contact">Enquire about a showreel</a>
     </article>
+  </div>
+
+  <div style="margin-top:65px">
+    <div class="intro">
+      <div class="eyebrow">Watch examples</div>
+      <h2>Video Production Examples</h2>
+      <p>A selection of video work and creative projects.</p>
+    </div>
+
+    <div class="video-grid">
+      <article class="video-card">
+        <div class="video-frame">
+          <iframe src="https://www.youtube.com/embed/5pkI-bnSBGQ" title="Video Production Example 1" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </article>
+      <article class="video-card">
+        <div class="video-frame">
+          <iframe src="https://www.youtube.com/embed/ssKtLSSQYmg" title="Video Production Example 2" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </article>
+      <article class="video-card">
+        <div class="video-frame">
+          <iframe src="https://www.youtube.com/embed/8j1MrD-3hnc" title="Video Production Example 3" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </article>
+      <article class="video-card">
+        <div class="video-frame">
+          <iframe src="https://www.youtube.com/embed/VRBVKsWs7lw" title="Video Production Example 4" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -354,11 +363,10 @@ footer {
       Interested in hearing Kotchin's music and production work?
       Get in touch by email to ask about tracks and examples.
     </p>
-    <a class="button" href="mailto:o.seager@yahoo.co.uk?subject=Music%20Enquiry">Ask about the music</a>
+    <a class="button" href="#contact">Ask about the music</a>
   </div>
 </section>
 
-<!-- BAND MERCH SECTION -->
 <section id="merch">
   <div class="intro">
     <div class="eyebrow">Kotchin Clothing</div>
@@ -429,25 +437,28 @@ footer {
     </table>
   </div>
   <p><small>*Profit figures are estimates based on the resale price. Prices are based on the designs and quantities shown; please email to confirm your order and requirements.</small></p>
-  <a class="button" href="mailto:o.seager@yahoo.co.uk?subject=Custom%20T-Shirt%20and%20Band%20Merch%20Enquiry">Enquire about Band Merch</a>
+  <a class="button" href="#contact">Enquire about Band Merch</a>
 </section>
 
 <section class="contact" id="contact">
   <div class="eyebrow">Let's work together</div>
-  <h2>Have a project in mind?</h2>
+  <h2>Contact Oliver Seager</h2>
   <p>
     Whether you're an artist, a band, a community group or
     someone with a creative idea, get in touch. Contact Kotchin
     for enquiries, availability and tailored quotes.
   </p>
   <p><a class="email" href="mailto:o.seager@yahoo.co.uk">o.seager@yahoo.co.uk</a></p>
-  <a class="button" href="mailto:o.seager@yahoo.co.uk?subject=Kotchin%20Production%20Enquiry">Email Kotchin</a>
+  <p><a class="email" href="tel:+447842000083">07842 000083</a></p>
+  <a class="button" href="mailto:o.seager@yahoo.co.uk?subject=Kotchin%20Production%20Enquiry">Email Oliver</a>
 </section>
+
 </main>
 
 <footer>
   © <span id="year"></span> Kotchin Production
 </footer>
+
 <script>
 document.getElementById("year").textContent = new Date().getFullYear();
 </script>
