@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kotchin Production | Music, Film & Creative Workshops</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #f5f2eb;
+  line-height: 1.7;
+}
+header {
+  background: #080808;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { font-size: 27px; font-weight: bold; letter-spacing: 3px; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
+nav a { color: white; text-decoration: none; font-size: 14px; }
+nav a:hover { color: #d6a65b; }
+.hero {
+  min-height: 570px;
+  padding: 100px 9%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(90deg, #080808 15%, #111b 65%, #1119),
+              url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+.eyebrow { color: #d6a65b; text-transform: uppercase; letter-spacing: 4px; }
+h1 { font-size: clamp(42px, 7vw, 76px); line-height: 1.1; margin: 18px 0; }
+.hero p { max-width: 650px; font-size: 19px; color: #ddd; }
+.button {
+  display: inline-block;
+  background: #d6a65b;
+  color: #111;
+  padding: 13px 25px;
+  margin-top: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 3px;
+}
+section { padding: 75px 9%; }
+.section-heading { font-size: 36px; margin-bottom: 18px; }
+.intro { max-width: 850px; color: #ccc; }
+.gold { color: #d6a65b; }
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 35px;
+}
+.service {
+  background: #1c1c1c;
+  padding: 27px;
+  border-bottom: 3px solid #d6a65b;
+}
+.service h3 { margin-bottom: 12px; color: #e6bd7e; }
+.studio { background: #1b1b1b; }
+.music { background: #171717; }
+.music-player {
+  background: #252525;
+  padding: 30px;
+  margin-top: 30px;
+  max-width: 650px;
+  border-radius: 8px;
+  text-align: center;
+}
+.record {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  margin: 10px auto 25px;
+  background: repeating-radial-gradient(circle, #111 0 3px, #292929 4px 5px);
+  border: 5px solid #333;
+  display: grid;
+  place-items: center;
+}
+.record span {
+  background: #d6a65b;
+  color: #111;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+audio { width: 100%; margin-top: 20px; }
+.contact { background: #1b1b1b; }
+footer {
+  background: #080808;
+  text-align: center;
+  padding: 30px;
+  color: #999;
+}
+@media(max-width:600px) {
+  header { padding: 20px 6%; }
+  nav { gap: 12px; }
+  section { padding: 55px 7%; }
+  .hero { padding: 75px 7%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">KOTCHIN PRODUCTION</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#workshops">Workshops</a>
+    <a href="#studio">Studio</a>
+    <a href="#music">Music</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="eyebrow">Music • Film • Creativity</div>
+  <h1>Make music.<br>Tell stories.<br>Create together.</h1>
+  <p>Music production, songwriting, filmmaking and creative workshops. Supporting artists, bands and communities to bring their ideas to life.</p>
+  <div><a class="button" href="#contact">Let's work together</a></div>
+</div>
+
+<section id="about">
+  <div class="eyebrow">About Kotchin</div>
+  <h2 class="section-heading">Creative experience. <span class="gold">Personal approach.</span></h2>
+  <p class="intro">Kotchin is a music producer, songwriter, workshop facilitator and filmmaker with over 20 years of experience in the field. He supports solo artists, bands and communities, offering creative guidance from the first idea through to the finished project.</p>
+</section>
+
+<section id="services">
+  <div class="eyebrow">What I offer</div>
+  <h2 class="section-heading">Creative Services</h2>
+  <div class="services">
+    <div class="service">
+      <h3>Recording & Production</h3>
+      <p>Recording for solo artists and full bands, music production and helping you develop your sound.</p>
+    </div>
+    <div class="service">
+      <h3>Mixing & Mastering</h3>
+      <p>Bringing your recordings together and preparing your music for release.</p>
+    </div>
+    <div class="service">
+      <h3>Songwriting</h3>
+      <p>Creative collaboration, developing ideas, lyrics, melodies and songs.</p>
+    </div>
+    <div class="service">
+      <h3>One-to-One Mentoring</h3>
+      <p>Individual creative support to build confidence, develop skills and move your projects forward.</p>
+    </div>
+    <div class="service">
+      <h3>Film & Music Videos</h3>
+      <p>Music videos, filming and creative visual storytelling.</p>
+    </div>
+    <div class="service">
+      <h3>Live Band Recording</h3>
+      <p>Capturing the energy and sound of bands performing together.</p>
+    </div>
+  </div>
+</section>
+
+<section id="workshops">
+  <div class="eyebrow">Creativity for everyone</div>
+  <h2 class="section-heading">Music & Community Workshops</h2>
+  <p class="intro">Creative workshops in a variety of community settings. Bringing people together through music, songwriting, recording, film and shared creative experiences. Sessions can be developed around the needs and interests of each group.</p>
+  <a class="button" href="#contact">Discuss a workshop</a>
+</section>
+
+<section id="studio" class="studio">
+  <div class="eyebrow">The recording space</div>
+  <h2 class="section-heading">Unity Sound Studios</h2>
+  <p class="intro">A creative space for recording, music production and developing ideas. More studio photographs and details coming soon.</p>
+</section>
+
+<section id="music" class="music">
+  <div class="eyebrow">Listen to Kotchin</div>
+  <h2 class="section-heading">The Music</h2>
+  <p class="intro">Explore Kotchin's music. A dedicated listening space for tracks, releases and collaborations.</p>
+  <div class="music-player">
+    <div class="record"><span>K</span></div>
+    <h3>Kotchin's Record Deck</h3>
+    <p>Music player coming soon</p>
+    <p>Tracks will be added here.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="eyebrow">Get in touch</div>
+  <h2 class="section-heading">Have a project in mind?</h2>
+  <p class="intro">For prices, quotes, availability or to discuss an idea, please get in touch. Every artist, band and community project has different needs.</p>
+  <a class="button" href="mailto:o.seager@yahoo.co.uk">Email Kotchin for a quote</a>
+  <p style="margin-top:20px;">o.seager@yahoo.co.uk</p>
+</section>
+
+<footer>
+  <p>© Kotchin Production | Music • Film • Workshops</p>
+</footer>
+
+</body>
+</html>
